@@ -1,0 +1,6 @@
+{
+  "name": "Honda Cars India — Candidate Assessment Portal",
+  "description": "Internal recruitment assessment platform for conducting multi-module tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
